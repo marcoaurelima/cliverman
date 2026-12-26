@@ -12,7 +12,7 @@ cat <<'ASCII_ART'
 
 ASCII_ART
 
-printtf "  Installing. Wait a moment...\n"
+printf "  Installing. Wait a moment...\n"
 git clone https://github.com/marcoaurelima/cliverman.git "${HOME}/.cliverman" >> /dev/null 2>&1
 result=$?
 if [[ $result -ne 0 ]]; then
